@@ -23,10 +23,6 @@ del **69,87 %**.
 
 ## Enlaces
 
-- Cuaderno de Google Colab con acceso de lectura: pendiente de agregar.
-- Aplicación pública en Streamlit: pendiente de publicar.
+- Cuaderno de Google Colab con acceso de lectura: https://colab.research.google.com/drive/1RDf3EQdT4n7hNq9yeCAK6Qum-nchaU7i?usp=sharing
+- Aplicación pública en Streamlit: https://ricardoarriaga-act3.streamlit.app/
 
-## Evidencias
-
-- Evaluación del modelo en Colab: pendiente de agregar la captura.
-- Aplicación publicada en Streamlit: pendiente de agregar la captura.
