@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+Reviews.csv
+carpeta_modelo/
+app_nueva.py
+app_respaldo.py
