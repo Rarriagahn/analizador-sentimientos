@@ -26,3 +26,19 @@ del **69,87 %**.
 - Cuaderno de Google Colab con acceso de lectura: https://colab.research.google.com/drive/1RDf3EQdT4n7hNq9yeCAK6Qum-nchaU7i?usp=sharing
 - Aplicación pública en Streamlit: https://ricardoarriaga-act3.streamlit.app/
 
+## Evidencias
+
+### Evaluación del modelo en Google Colab
+
+El modelo clasificó correctamente 2 096 de las 3 000 reseñas de prueba,
+con una exactitud del **69,87 %**.
+
+![Reporte de evaluación y matriz de confusión](evaluacion-colab.png)
+
+### Prueba de la aplicación publicada en Streamlit
+
+La aplicación clasificó el texto `Love` como **Positivo** con un
+**96,7 % de confianza**.
+
+![Resultado del analizador en Streamlit](prueba-streamlit.png)
+
